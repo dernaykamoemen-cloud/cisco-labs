@@ -32,7 +32,7 @@ www.ul.edu.lb:
 <html>
 <head></head>
 <body>
-<h1>Welcome to www.ul.edu.lb</h1>
+
 <a href="http://webmail.ul.edu.lb">Go to Webmail</a>
 </body>
 </html>
@@ -42,7 +42,7 @@ webmail.ul.edu.lb:
 <html>
 <head></head>
 <body>
-<h1>Welcome to webmail.ul.edu.lb</h1>
+
 <a href="http://www.ul.edu.lb">Go to the main website</a>
 </body>
 </html>
